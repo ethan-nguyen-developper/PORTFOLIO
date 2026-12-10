@@ -6,8 +6,8 @@ function Documentations() {
             <h1>Veuillez trouver le "Tableau de synthèse" et toutes les documentations relatives à ma formation et mes projets en entreprise.</h1>
             <a href="#">Visualiser mon tableau de synthèse en pdf</a>
             <a href="#">Télécharger mon tableau de synthèse en version modifiable</a>
-            <Link to="/ecole">Projets écoles</Link>
-            <a href="#">Projets entreprise</a>
+            <Link to="/ecole">Projets école</Link>
+            <Link to="/entreprise">Projets entreprise</Link>
         </>
     )
 }
